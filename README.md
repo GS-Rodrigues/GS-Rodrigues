@@ -1,47 +1,77 @@
 
 # Guilherme Rodrigues
 
-**Computer Science Undergraduate at UNICAMP | Enterprise Systems, Data & Software Engineering**
+**Computer Science @ UNICAMP | Enterprise Systems | Technology & Industrial Operations**
 
-Computer Science undergraduate with professional experience in the automotive industry since 2021, working at the intersection of technology, business and industrial operations.
+I study Computer Science at UNICAMP and have worked in the automotive industry since 2021.
 
-My background includes enterprise systems, data analysis, process automation, strategic sourcing and industrial competitiveness.
+My interests lie at the intersection of technology and business, particularly in understanding complex systems and developing practical solutions for industrial and enterprise environments.
 
-I am currently developing my technical expertise in software engineering, system architecture and enterprise technology integration.
+Currently exploring software engineering, system architecture, data engineering and artificial intelligence.
 
-## Technical Skills
+<a href="https://www.linkedin.com/in/-guilherme-rodrigues/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-| Domain | Technologies |
-| --- | --- |
-| Programming | Python, C, VBA |
-| Databases | SQL, PostgreSQL |
-| Data & Analytics | Power BI, Pandas, Streamlit, Excel |
-| Enterprise Systems | TOTVS Protheus, Fluig |
-| Development Tools | Git, GitHub, GitHub Actions |
-| Automation | Web Scraping, Requests, BeautifulSoup |
+---
 
-## Projects
+## Technologies & Tools
 
-### Market Intelligence Platform — Monitor Mercado
+### Enterprise Systems
 
-An automated data collection and analytics platform focused on exchange rates and aluminum market information.
+<p>
+    <img src="https://brainbox.com.br/wp-content/uploads/2021/12/cropped-prhotheus_logo.png" height="40" alt="TOTVS Protheus" title="TOTVS Protheus"/>
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://portal.grupompr.com.br/img/fluig.png" height="40" alt="TOTVS Fluig" title="TOTVS Fluig"/>
+</p>
 
-The project integrates data collection, processing, database storage and interactive visualization.
+### Data & Analytics
 
-- [Data Collection & Pipelines](https://github.com/GS-Rodrigues/webscraping)
-- [Analytics Dashboard](https://github.com/GS-Rodrigues/data-dashboard)
+<p>
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/250px-New_Power_BI_Logo.svg.png" height="42" alt="Power BI" title="Power BI"/>
+    &nbsp;&nbsp;
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg/330px-Microsoft_Office_Excel_%282019%E2%80%932025%29.svg.png" height="42" alt="Excel" title="Excel"/>
+    &nbsp;&nbsp;
+    <img src="https://devicon-website.vercel.app/api/postgresql/original.svg" height="42" alt="PostgreSQL" title="PostgreSQL"/>
+    &nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="42" alt="Streamlit" title="Streamlit"/>
+</p>
 
-**Stack:** Python, PostgreSQL, GitHub Actions and Streamlit.
+### Development
 
-## Areas of Interest
+<p>
+    <img src="https://devicon-website.vercel.app/api/python/original.svg" height="42" alt="Python" title="Python"/>
+    &nbsp;&nbsp;
+    <img src="https://devicon-website.vercel.app/api/c/original.svg" height="42" alt="C" title="C"/>
+    &nbsp;&nbsp;
+    <img src="https://devicon-website.vercel.app/api/java/original.svg" height="42" alt="Java" title="Java"/>
+    &nbsp;&nbsp;
+    <img src="https://devicon-website.vercel.app/api/git/original.svg" height="42" alt="Git" title="Git"/>
+    &nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="42" alt="GitHub Actions" title="GitHub Actions"/>
+</p>
 
-- Software Engineering
-- Enterprise Systems
-- System Architecture
-- Data Engineering
-- Process Automation
+---
+
+## Selected Projects
+
+### Market Intelligence — Monitor Mercado
+
+An automated platform for collecting, processing and visualizing market data, including exchange rates and aluminum prices (LME).
+
+The project connects automated data pipelines, a relational database and an interactive dashboard to support business analysis.
+
+`Python` `PostgreSQL` `BeautifulSoup` `GitHub Actions` `Streamlit`
+
+[Data Pipeline](https://github.com/GS-Rodrigues/webscraping) · [Analytics Dashboard](https://github.com/GS-Rodrigues/data-dashboard)
+
+---
+
+## Technical Interests
+
+- Enterprise Systems & Integration
+- Software Engineering & Architecture
+- Data Engineering & Analytics
+- Artificial Intelligence
 - Industrial Digital Transformation
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/-guilherme-rodrigues/)
