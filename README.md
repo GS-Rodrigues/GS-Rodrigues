@@ -20,9 +20,11 @@ Currently exploring software engineering, system architecture, data engineering 
 ### Enterprise Systems
 
 <p>
-    <img src="https://brainbox.com.br/wp-content/uploads/2021/12/cropped-prhotheus_logo.png" height="40" alt="TOTVS Protheus" title="TOTVS Protheus"/>
-    &nbsp;&nbsp;&nbsp;
-    <img src="https://portal.grupompr.com.br/img/fluig.png" height="40" alt="TOTVS Fluig" title="TOTVS Fluig"/>
+    <img src="https://portalerp.com/uploads/companies/I16XAulhcl0G8Rn6H-o09.webp" height="75" alt="TOTVS" title="TOTVS"/>
+    &nbsp;&nbsp;
+    <img src="https://brainbox.com.br/wp-content/uploads/2021/12/cropped-prhotheus_logo.png" height="35" alt="TOTVS Protheus" title="TOTVS Protheus"/>
+    &nbsp;&nbsp;
+    <img src="https://portal.grupompr.com.br/img/fluig.png" height="45" alt="TOTVS Fluig" title="TOTVS Fluig"/>
 </p>
 
 ### Data & Analytics
