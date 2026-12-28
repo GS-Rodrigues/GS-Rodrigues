@@ -1,87 +1,47 @@
-# 💻 Guilherme Rodrigues
 
-**Analista de Dados | Python • SQL • Automação • Web Scraping**
+# Guilherme Rodrigues
 
-Sou estudante de **Ciência da Computação na UNICAMP** e atuo com **dados e tecnologia**, desenvolvendo automações, pipelines e aplicações que reduzem tarefas manuais e apoiam decisões de negócio.
+**Computer Science Undergraduate at UNICAMP | Enterprise Systems, Data & Software Engineering**
 
-Tenho experiência com **Python, SQL, PostgreSQL, web scraping e automação de processos**, além de conhecimentos em desenvolvimento de software e análise de dados.
+Computer Science undergraduate with professional experience in the automotive industry since 2021, working at the intersection of technology, business and industrial operations.
 
-<p align="left">
-    <a href="https://br.linkedin.com/in/-guilherme-rodrigues">
-        <img alt="LinkedIn" title="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/-Linkedin-blue.svg?logo=linkedin___"/>
-    </a>
-</p>
+My background includes enterprise systems, data analysis, process automation, strategic sourcing and industrial competitiveness.
 
-<br>
+I am currently developing my technical expertise in software engineering, system architecture and enterprise technology integration.
 
-## 🤖 Linguagens e Tecnologias
+## Technical Skills
 
-<img 
- align="left"
- alt="Python"
- title="Python"
- width="40px"
- style="padding-right: 10px;"
- src="https://devicon-website.vercel.app/api/python/original.svg"
-/>
+| Domain | Technologies |
+| --- | --- |
+| Programming | Python, C, VBA |
+| Databases | SQL, PostgreSQL |
+| Data & Analytics | Power BI, Pandas, Streamlit, Excel |
+| Enterprise Systems | TOTVS Protheus, Fluig |
+| Development Tools | Git, GitHub, GitHub Actions |
+| Automation | Web Scraping, Requests, BeautifulSoup |
 
-<img 
- align="left"
- alt="Java"
- title="Java"
- width="40px"
- style="padding-right: 10px;"
- src="https://devicon-website.vercel.app/api/java/original.svg"
-/>
+## Projects
 
-<img 
- align="left"
- alt="C"
- title="C"
- width="40px"
- style="padding-right: 10px;"
- src="https://devicon-website.vercel.app/api/c/original.svg"
-/>
+### Market Intelligence Platform — Monitor Mercado
 
-<img 
- align="left"
- alt="PostgreSQL"
- title="PostgreSQL"
- width="40px"
- style="padding-right: 10px;"
- src="https://devicon-website.vercel.app/api/postgresql/original.svg"
-/>
+An automated data collection and analytics platform focused on exchange rates and aluminum market information.
 
-<img 
- align="left"
- alt="Git"
- title="Git"
- width="40px"
- style="padding-right: 10px;"
- src="https://devicon-website.vercel.app/api/git/original.svg"
-/>
+The project integrates data collection, processing, database storage and interactive visualization.
 
-<br><br><br>
+- [Data Collection & Pipelines](https://github.com/GS-Rodrigues/webscraping)
+- [Analytics Dashboard](https://github.com/GS-Rodrigues/data-dashboard)
 
-## 📊 Dashboard
+**Stack:** Python, PostgreSQL, GitHub Actions and Streamlit.
 
-🔗 **[Acessar meu dashboard](https://guilherme-rodrigues.streamlit.app/)**
+## Areas of Interest
 
-## 👨‍💻 Projetos
+- Software Engineering
+- Enterprise Systems
+- System Architecture
+- Data Engineering
+- Process Automation
+- Industrial Digital Transformation
 
-### 🔹 Monitor Mercado | Web Scraping & Data Pipeline
+## Contact
 
-Pipeline automatizado para **coleta, tratamento e armazenamento de dados de mercado**, incluindo informações de câmbio e do mercado europeu de alumínio (LME).
-
-**Tecnologias:** Python • BeautifulSoup • Requests • SQL • PostgreSQL • Git
-
-🔗 **[Repositório — Web Scraping](https://github.com/GS-Rodrigues/webscraping)**
-🔗 **[Repositório — Data Dashboard](https://github.com/GS-Rodrigues/data_dashboard)**
-
----
-
-### 🔹 Automação e Análise de Dados
-
-Projetos voltados à automação de processos, tratamento de dados e construção de ferramentas para transformar dados brutos em informações úteis para tomada de decisão.
-
-**Tecnologias:** Python • SQL • PostgreSQL • Power BI • Excel/VBA
+[LinkedIn](https://www.linkedin.com/in/-guilherme-rodrigues/)
